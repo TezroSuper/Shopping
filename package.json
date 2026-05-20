@@ -1,0 +1,6 @@
+{
+  "name": "tezro-shopping",
+  "version": "1.0.0",
+  "description": "Tezro Shopping Module",
+  "scripts": { "dev": "vite" }
+}
