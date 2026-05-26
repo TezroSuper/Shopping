@@ -1,3 +1,42 @@
-body { margin: 0; background: #0A192F; font-family: monospace; }
-.btn { cursor: pointer; transition: 0.2s; }
-.btn:active { transform: scale(0.95); }
+body { font-family: sans-serif; background: #f9f9f9; margin: 0; padding-bottom: 80px; }
+
+/* پروڈکٹ گریڈ */
+.grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); 
+    gap: 15px; 
+    padding: 15px; 
+}
+
+/* کارڈ کا پروفیشنل لُک */
+.card { 
+    background: white; 
+    padding: 12px; 
+    border-radius: 16px; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    text-align: center;
+    border: 1px solid #f0f0f0;
+}
+
+/* بٹن کا اسٹائل */
+button { 
+    width: 100%; 
+    background: #1e8e3e; 
+    color: white; 
+    border: none; 
+    padding: 8px; 
+    border-radius: 8px; 
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* ہیڈر اور فوٹر کو فکس کرنا */
+header { position: sticky; top: 0; z-index: 1000; background: white; }
+footer { position: fixed; bottom: 0; width: 100%; display: flex; justify-content: space-around; background: white; padding: 15px 0; border-top: 1px solid #eee; }
+footer { 
+    position: fixed; 
+    bottom: 0; 
+    width: 100%; 
+    z-index: 1000; 
+}
